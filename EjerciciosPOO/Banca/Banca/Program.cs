@@ -4,7 +4,7 @@ using System.Globalization;
 Console.OutputEncoding = System.Text.Encoding.UTF8;
 CultureInfo.CurrentCulture = new CultureInfo("es-ES");
 
-var cuenta1 = new CuentaBancaria("12345678A", "Ana García")
+var cuenta1 = new CuentaBancaria()
 {
     Titular = "Ana García",
     Dni = "12345678A",
@@ -12,7 +12,7 @@ var cuenta1 = new CuentaBancaria("12345678A", "Ana García")
     Saldo = 1500.50m
 };
 
-var cuenta2 = new CuentaBancaria("11223344C", "Lucía Martín")
+var cuenta2 = new CuentaBancaria()
 {
     Titular = "Lucía Martín",
     Dni = "11223344C",

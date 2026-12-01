@@ -1,10 +1,10 @@
 ﻿namespace Banca.Models;
 
 //
-public class CuentaBancaria(string dni, string titular)
+public class CuentaBancaria
 {
-    public required string Titular { get; init; } = titular;
-    public required string Dni { get; init; } = dni;
+    public required string Titular { get; init; } 
+    public required string Dni { get; init; } 
 
     public decimal Saldo { get;
         set
@@ -15,9 +15,13 @@ public class CuentaBancaria(string dni, string titular)
         } 
     }
     public required Enum EstadoCuenta { get; set; }
-    
+
+    public DateTime FechaCreacion { get; init; } = DateTime.Today;
+
     public void IngresarSaldo(decimal cantidad)
     {
+        if(EstadoCuenta != EstadoCuenta.Operativa)
+            throw new Exception("Esta cuenta no esta operativa");
         if (cantidad < 0)
             throw new Exception("El saldo a ingresar no puede ser negativo");
         Saldo += cantidad;
@@ -25,6 +29,8 @@ public class CuentaBancaria(string dni, string titular)
 
     public void RetirarSaldo(decimal cantidad)
     {
+        if(EstadoCuenta != EstadoCuenta.Operativa)
+            throw new Exception("Esta cuenta no esta operativa");
         if(cantidad>Saldo) 
             throw new Exception("La cantidad solicitada es mayor que el saldo disponible ");
         Saldo -= cantidad;
