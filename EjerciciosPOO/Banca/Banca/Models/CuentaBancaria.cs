@@ -14,13 +14,14 @@ public class CuentaBancaria
             field = value;
         } 
     }
-    public required Enum EstadoCuenta { get; set; }
+
+    public EstadoCuenta Disponibilidad { get; set; } 
 
     public DateTime FechaCreacion { get; init; } = DateTime.Today;
 
     public void IngresarSaldo(decimal cantidad)
     {
-        if(EstadoCuenta != EstadoCuenta.Operativa)
+        if(Disponibilidad != EstadoCuenta.Operativa)
             throw new Exception("Esta cuenta no esta operativa");
         if (cantidad < 0)
             throw new Exception("El saldo a ingresar no puede ser negativo");
@@ -29,7 +30,7 @@ public class CuentaBancaria
 
     public void RetirarSaldo(decimal cantidad)
     {
-        if(EstadoCuenta != EstadoCuenta.Operativa)
+        if(Disponibilidad != EstadoCuenta.Operativa)
             throw new Exception("Esta cuenta no esta operativa");
         if(cantidad>Saldo) 
             throw new Exception("La cantidad solicitada es mayor que el saldo disponible ");
@@ -43,7 +44,7 @@ public class CuentaBancaria
         Console.WriteLine("====================================");
         Console.WriteLine($"Titular: {Titular}");
         Console.WriteLine($"DNI: {Dni}");
-        Console.WriteLine($"Estado de cuenta: {EstadoCuenta}");
+        Console.WriteLine($"Estado de cuenta: {Disponibilidad}");
         Console.WriteLine($"Saldo: {Saldo:C2} ");
         Console.WriteLine("====================================");
     }
@@ -62,6 +63,6 @@ public class CuentaBancaria
 
     public override string ToString()
     {
-        return $"Titular: {Titular} DNI: {Dni} Estado de cuenta: {EstadoCuenta} Saldo: {Saldo:C2}";
+        return $"Titular: {Titular} DNI: {Dni} Estado de cuenta: {Disponibilidad} Saldo: {Saldo:C2}";
     }
 }
