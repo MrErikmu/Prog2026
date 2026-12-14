@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Gasolinera")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c6e8aa1886babbe38d9e625caaca07a509f38a92")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+93c072e14dc589e871926458f8c30621ec42ec97")]
 [assembly: System.Reflection.AssemblyProductAttribute("Gasolinera")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Gasolinera")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

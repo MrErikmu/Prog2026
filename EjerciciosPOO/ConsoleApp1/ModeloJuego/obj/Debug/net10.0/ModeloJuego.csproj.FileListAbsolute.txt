@@ -1,0 +1,15 @@
+D:\USERS_NO_BORRAR\emu914\Prog2026\EjerciciosPOO\ConsoleApp1\ModeloJuego\bin\Debug\net10.0\ModeloJuego.exe
+D:\USERS_NO_BORRAR\emu914\Prog2026\EjerciciosPOO\ConsoleApp1\ModeloJuego\bin\Debug\net10.0\ModeloJuego.deps.json
+D:\USERS_NO_BORRAR\emu914\Prog2026\EjerciciosPOO\ConsoleApp1\ModeloJuego\bin\Debug\net10.0\ModeloJuego.runtimeconfig.json
+D:\USERS_NO_BORRAR\emu914\Prog2026\EjerciciosPOO\ConsoleApp1\ModeloJuego\bin\Debug\net10.0\ModeloJuego.dll
+D:\USERS_NO_BORRAR\emu914\Prog2026\EjerciciosPOO\ConsoleApp1\ModeloJuego\bin\Debug\net10.0\ModeloJuego.pdb
+D:\USERS_NO_BORRAR\emu914\Prog2026\EjerciciosPOO\ConsoleApp1\ModeloJuego\obj\Debug\net10.0\ModeloJuego.GeneratedMSBuildEditorConfig.editorconfig
+D:\USERS_NO_BORRAR\emu914\Prog2026\EjerciciosPOO\ConsoleApp1\ModeloJuego\obj\Debug\net10.0\ModeloJuego.AssemblyInfoInputs.cache
+D:\USERS_NO_BORRAR\emu914\Prog2026\EjerciciosPOO\ConsoleApp1\ModeloJuego\obj\Debug\net10.0\ModeloJuego.AssemblyInfo.cs
+D:\USERS_NO_BORRAR\emu914\Prog2026\EjerciciosPOO\ConsoleApp1\ModeloJuego\obj\Debug\net10.0\ModeloJuego.csproj.CoreCompileInputs.cache
+D:\USERS_NO_BORRAR\emu914\Prog2026\EjerciciosPOO\ConsoleApp1\ModeloJuego\obj\Debug\net10.0\ModeloJuego.sourcelink.json
+D:\USERS_NO_BORRAR\emu914\Prog2026\EjerciciosPOO\ConsoleApp1\ModeloJuego\obj\Debug\net10.0\ModeloJuego.dll
+D:\USERS_NO_BORRAR\emu914\Prog2026\EjerciciosPOO\ConsoleApp1\ModeloJuego\obj\Debug\net10.0\refint\ModeloJuego.dll
+D:\USERS_NO_BORRAR\emu914\Prog2026\EjerciciosPOO\ConsoleApp1\ModeloJuego\obj\Debug\net10.0\ModeloJuego.pdb
+D:\USERS_NO_BORRAR\emu914\Prog2026\EjerciciosPOO\ConsoleApp1\ModeloJuego\obj\Debug\net10.0\ModeloJuego.genruntimeconfig.cache
+D:\USERS_NO_BORRAR\emu914\Prog2026\EjerciciosPOO\ConsoleApp1\ModeloJuego\obj\Debug\net10.0\ref\ModeloJuego.dll

@@ -11,7 +11,7 @@ public static class SocioFactory
             Titular = "Joseph Joestar",
             Saldo = 10000.5m,
             LitrosAcumulados = 100,
-            TipoCombustible = TipoCombustible.Diesel
+            TipoCombustible = TipoCombustible.Diesel,
             FechaCreacion = DateTime.UtcNow
         };
         Socio socio2 = new Socio()
@@ -19,7 +19,7 @@ public static class SocioFactory
             Titular = "Seto Kaiba",
             Saldo = 10000.5m,
             LitrosAcumulados = 10000,
-            TipoCombustible = TipoCombustible.Gasolina
+            TipoCombustible = TipoCombustible.Gasolina,
             FechaCreacion = DateTime.UtcNow
         }; 
         Socio socio3 = new Socio()
@@ -27,7 +27,7 @@ public static class SocioFactory
             Titular = " Ristiano Cronaldo",
             Saldo = 600,
             LitrosAcumulados = 10,
-            TipoCombustible = TipoCombustible.Diesel
+            TipoCombustible = TipoCombustible.Diesel,
             FechaCreacion = DateTime.UtcNow
         };
         Socio socio4 = new Socio()
@@ -43,7 +43,7 @@ public static class SocioFactory
             Titular = "Kenry Havil",
             Saldo = 80,
             LitrosAcumulados = 6,
-            TipoCombustible = TipoCombustible.Diesel
+            TipoCombustible = TipoCombustible.Diesel,
             FechaCreacion = DateTime.UtcNow
         };
         Socio[] listado = [socio1, socio2, socio3, socio4, socio5];
